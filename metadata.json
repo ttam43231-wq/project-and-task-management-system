@@ -1,0 +1,6 @@
+{
+  "name": "ระบบบริหารจัดการงานและโครงการภายในองค์กร",
+  "description": "เว็บแอปพลิเคชันบริหารจัดการงาน โครงการ ติดตามความคืบหน้า อนุมัติงาน และรายงานสรุปผลภายในองค์กรสำหรับทุกแผนก",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
